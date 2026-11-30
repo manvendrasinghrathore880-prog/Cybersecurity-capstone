@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phishing Website Detection System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Phishing Website Detection System</h1>
+    <p>Check a website address for common warning signs</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <label for="urlInput">Enter website URL</label>
+      <div class="row">
+        <input type="text" id="urlInput" placeholder="https://www.example.com">
+        <button id="checkBtn">Check</button>
+        <button id="clearBtn" class="secondary">Clear</button>
+      </div>
+      <p id="error"></p>
+    </section>
+
+    <section class="card hidden" id="resultBox">
+      <h2 id="verdict"></h2>
+      <p id="scoreText"></p>
+      <div class="bar"><div id="barFill"></div></div>
+      <h3>Reasons</h3>
+      <ul id="reasonList"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Recent Checks</h2>
+      <ul id="historyList"><li>No URL checked yet.</li></ul>
+    </section>
+
+    <section class="card">
+      <h2>Safety Tips</h2>
+      <ul>
+        <li>Read the domain name carefully before logging in.</li>
+        <li>HTTPS alone does not prove that a website is genuine.</li>
+        <li>Never share your OTP or password through an unknown link.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>Educational project. A low score does not guarantee that a website is safe.</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
